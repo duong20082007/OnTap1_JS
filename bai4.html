@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Quản lý Sinh viên - Bài 3: Sửa Sinh viên</h2>
+    
+    <form id="studentForm">
+        <input type="hidden" id="editId">
+        <input type="text" id="nameInp" placeholder="Tên sinh viên" required>
+        <input type="number" id="ageInp" placeholder="Tuổi" required>
+        <input type="text" id="classInp" placeholder="Lớp" required>
+        
+        <button type="submit" id="btnSubmit">Thêm sinh viên</button>
+        <button type="button" id="btnCancel" style="display: none;">Hủy</button>
+    </form>
+
+    <table id="table" border="1">
+        <caption>Danh sách Sinh viên</caption>
+    </table>
+    <script src="./bai4.js"></script>
+</body>
+</html>

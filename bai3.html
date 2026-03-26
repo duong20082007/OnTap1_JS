@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Quản Lý Sinh Viên</h2>
+    <form>
+        <input type="text" placeholder="Tên sinh viên" id="name">
+        <input type="number" placeholder="Tuổi" id="age">
+        <input type="text" placeholder="Lớp(ví dụ: CNTT-12)" id="class">
+        <button type="submit" id="addBtn">Thêm sinh viên</button>
+    </form>
+    <table border="1">
+    <thead>
+        <tr>
+            <th>STT</th>
+            <th>Tên sinh viên</th>
+            <th>Tuổi</th>
+            <th>Lớp</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody id="studentTableBody"></tbody>
+    <script src="./bai3.js"></script>
+</body>
+</html>
